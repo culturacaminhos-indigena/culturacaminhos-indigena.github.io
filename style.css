@@ -1,0 +1,155 @@
+/* Paleta de cores inspirada em comunidades indígenas sul-americanas */
+
+:root {
+  /* Cores da natureza amazônica */
+  --verde-floresta: #1b4332;     /* Verde profundo da selva */
+  --verde-claro: #52b788;        /* Verde das folhas */
+  --terra: #6b4423;              /* Tom de terra vermelha */
+  --ocre: #c97c3d;               /* Ocre indígena */
+  
+  /* Cores do céu e água */
+  --azul-rio: #1d3557;           /* Azul das águas amazônicas */
+  --azul-claro: #457b9d;         /* Azul do céu */
+  --turquesa: #2a9d8f;           /* Turquesa dos afluentes */
+  
+  /* Cores de piedras e minerais */
+  --preto-noite: #0b0d0d;        /* Noite indígena */
+  --cinza-pedra: #6c757d;        /* Tons de pedra */
+  --ouro-natural: #d4af37;       /* Ouro dos adornos */
+  
+  /* Cores de flores e tinturas naturais */
+  --vermelho-urucum: #d62828;    /* Vermelho do Urucum */
+  --amarelo-natural: #f4d35e;    /* Amarelo natural */
+  --roxo-indigo: #5a189a;        /* Índigo natural */
+  
+  /* Cores neutras complementares */
+  --branco-natural: #faf9f6;     /* Branco natural (palha) */
+  --marrom-escuro: #3e2723;      /* Marrom escuro */
+}
+
+/* Tipografia e Fontes */
+body {
+  background-color: var(--branco-natural);
+  color: var(--preto-noite);
+  font-family: 'Georgia', serif;
+  line-height: 1.6;
+}
+
+/* Headers */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--verde-floresta);
+  font-weight: bold;
+}
+
+h1 {
+  border-bottom: 3px solid var(--vermelho-urucum);
+  padding-bottom: 0.5rem;
+}
+
+/* Links */
+a {
+  color: var(--azul-rio);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--turquesa);
+  text-decoration: underline;
+}
+
+/* Botões */
+button, .btn {
+  background-color: var(--terra);
+  color: var(--branco-natural);
+  border: 2px solid var(--ocre);
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover, .btn:hover {
+  background-color: var(--ocre);
+}
+
+/* Cards e Containers */
+.card {
+  background-color: var(--branco-natural);
+  border-left: 5px solid var(--verde-claro);
+  box-shadow: 0 2px 8px rgba(27, 67, 50, 0.1);
+  padding: 1.5rem;
+  border-radius: 4px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Destaques e Acentos */
+.highlight {
+  background-color: var(--amarelo-natural);
+  color: var(--preto-noite);
+  padding: 0.25rem 0.5rem;
+  border-radius: 3px;
+}
+
+.accent {
+  color: var(--vermelho-urucum);
+  font-weight: bold;
+}
+
+/* Seções */
+section {
+  padding: 3rem 0;
+  border-top: 1px solid var(--cinza-pedra);
+}
+
+section:first-of-type {
+  border-top: none;
+}
+
+/* Tabelas */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1.5rem 0;
+}
+
+table th {
+  background-color: var(--verde-floresta);
+  color: var(--branco-natural);
+  padding: 0.75rem;
+  text-align: left;
+}
+
+table td {
+  padding: 0.75rem;
+  border-bottom: 1px solid var(--cinza-pedra);
+}
+
+/* YouTube Video Frame */
+.ytube {
+  display: flex;
+  justify-content: center;
+  margin: 2rem 0;
+}
+
+.ytube iframe {
+  border: 8px solid var(--verde-floresta);
+  border-radius: 4px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Footer */
+footer {
+  background-color: var(--verde-floresta);
+  color: var(--branco-natural);
+  padding: 2rem;
+  text-align: center;
+  margin-top: 3rem;
+}
+
