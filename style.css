@@ -40,6 +40,10 @@
 /* Tipografia e Fontes */
 body {
   background-color: var(--branco-natural);
+  background-image: url('assets/background1.png');
+  background-repeat: repeat;
+  background-attachment: fixed;
+  background-size: auto;
   color: var(--preto-noite);
   font-family: 'Kalam', normal;
   font-size: larger;
@@ -165,6 +169,8 @@ table td {
 /* Descrição */
 .descricao {
   margin: 10px;
+  border-radius: 5px;
+  padding: 5px;
 }
 
 /* Admonition - Introdução */
@@ -174,7 +180,7 @@ table td {
   border-radius: 4px;
   padding: 1rem;
   margin: 1.5rem 0;
-  margin-left: 1.5rem;
+  margin-left: 15%;
   color: var(--preto-noite);
 }
 
@@ -186,4 +192,5 @@ footer {
   text-align: center;
   margin-top: 3rem;
 }
+
 
